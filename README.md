@@ -4,7 +4,9 @@
 
 ![Portfolio overview](assets/preview.png)
 
-Start with [enterprise integrations](https://rihard0.github.io/integration-readiness-ai/) or [customer discovery](https://rihard0.github.io/feedback-intelligence/). Both experiments use synthetic examples. [Green Thumb](https://rihard0.github.io/green-thumb-gifting/) explores a consumer growth hypothesis.
+[Simulate the economics of a €5 subscription](https://rihard0.github.io/ai-product-economics/) and use the [launch readiness worksheet](https://rihard0.github.io/ai-pm-toolkit/#ai-launch-readiness) to decide whether the quality assumptions justify a pilot.
+
+Explore [enterprise integrations](https://rihard0.github.io/integration-readiness-ai/) or [customer discovery](https://rihard0.github.io/feedback-intelligence/). Both experiments use synthetic examples. [Green Thumb](https://rihard0.github.io/green-thumb-gifting/) explores a consumer growth hypothesis.
 
 The professional case studies cover three decisions.
 
